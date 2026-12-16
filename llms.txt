@@ -1,0 +1,41 @@
+# Sentrix Code GmbH
+
+> Sentrix Code GmbH entwickelt in Monheim am Rhein Individualsoftware, Apps und KI-Anwendungen für den Mittelstand. Das Team bietet auch Workshops und Softwareprüfungen an.
+
+Sentrix Code GmbH is a software development company based in Monheim am Rhein, Germany. Its work includes custom business software, mobile apps, systems integration, AI, workshops and security testing.
+
+Kontakt / Contact: contact@sentrixcode.com
+
+## Deutsch
+
+- [Sentrix Code · Software und KI für den Mittelstand, zum Festpreis](https://sentrixcode.com/): Software, Apps und KI für den Mittelstand zum Festpreis. Software, die zu Ihren Abläufen passt, damit KI in Ihrem Team mitarbeitet. Erstgespräch für 0 €.
+- [Leistungen](https://sentrixcode.com/leistungen/): Individualsoftware, Apps, KI-Integration und Schulungen für den Mittelstand und kleinere Unternehmen, zum Festpreis. Sentrix Code aus Monheim am Rhein.
+- [Individualsoftware zum Festpreis](https://sentrixcode.com/leistungen/softwareentwicklung/): Wir entwickeln Individualsoftware für den Mittelstand, verbinden bestehende Programme und rechnen mit Ihnen durch, wann sich das lohnt. Erstgespräch kostenlos.
+- [App-Entwicklung für iOS und Android](https://sentrixcode.com/leistungen/app-entwicklung/): Apps für iOS und Android aus einer gemeinsamen Codebasis, vom Konzept bis zur Veröffentlichung im Store.
+- [KI im Team](https://sentrixcode.com/leistungen/ki/): KI-Assistenten, Automatisierung und Schulungen für den Mittelstand. KI arbeitet dort gut mit, wo Ihre Software zu Ihren Abläufen passt.
+- [Schnittstellen und APIs](https://sentrixcode.com/leistungen/schnittstellen/): Schnittstellen zwischen ERP, Shop, CRM und Fachsystemen, damit Arbeit automatisch läuft und KI an Ihre Daten kommt. Dazu Backends und APIs mit Tests und Überwachung.
+- [Modernisierung und Code-Audit](https://sentrixcode.com/leistungen/modernisierung/): Altsysteme Schritt für Schritt ablösen, während der Betrieb weitergeht, und bestehende Software im Code-Audit prüfen. Zum Festpreis, aus Monheim am Rhein.
+- [IT-Sicherheit und Pentesting](https://sentrixcode.com/leistungen/it-sicherheit/): Grundabsicherung in jeder Software, Penetrationstests für kritische Systeme und Sicherheitstests mit KI-Agentenschwärmen, auch für Software, die nicht von uns stammt. Aus Monheim am Rhein.
+- [KI-Workshops für den Mittelstand](https://sentrixcode.com/leistungen/workshops/): Schulungen für mittelständische und kleinere Unternehmen, in denen Ihr Team lernt, besser mit KI zu arbeiten, sie einzubinden und Arbeit zu automatisieren. Vor Ort oder remote.
+- [Projekte](https://sentrixcode.com/projekte/): Projekte von Sentrix Code: ein Terminbuch für Zahnarztpraxen, ein KI-Assistent, Apps für iOS und Android, eine Plattform für Social Commerce und unsere eigenen KI-Werkzeuge.
+- [Über uns](https://sentrixcode.com/ueber-uns/): Die Sentrix Code GmbH aus Monheim am Rhein, geführt von Luca Finn Wiegand und Sven Fredrik Maibaum. Software, Apps und KI für den Mittelstand.
+- [Kontakt](https://sentrixcode.com/kontakt/): Schreiben Sie Sentrix Code: Kontaktformular und E-Mail an contact@sentrixcode.com. Sentrix Code GmbH, Monheim am Rhein.
+- [Impressum](https://sentrixcode.com/impressum/): Impressum der Sentrix Code GmbH, Monheim am Rhein.
+- [Datenschutzerklärung](https://sentrixcode.com/datenschutz/): Wie die Sentrix Code GmbH personenbezogene Daten auf dieser Website verarbeitet.
+
+## English
+
+- [Sentrix Code · Software and AI for mid-sized companies, at a fixed price](https://sentrixcode.com/en/): Software, apps and AI for mid-sized companies at a fixed price. Software that fits the way you work, so AI can work in your team. First conversation: €0.
+- [Services](https://sentrixcode.com/en/services/): Custom software, apps, AI integration and training for mid-sized and smaller companies, at a fixed price. Sentrix Code from Monheim am Rhein, Germany.
+- [Fixed-price custom software](https://sentrixcode.com/en/services/software-development/): We build custom software for small and medium-sized businesses, connect the tools you already use and work out when it will pay off. The first call is free.
+- [App development for iOS and Android](https://sentrixcode.com/en/services/app-development/): Apps for iOS and Android from one shared codebase, from the concept to the release in the stores.
+- [AI in your team](https://sentrixcode.com/en/services/ai/): AI assistants, automation and training for mid-sized companies. AI works best where your software fits the way you work.
+- [Integrations and APIs](https://sentrixcode.com/en/services/integrations/): Integrations between ERP, shop, CRM and specialist systems, so work runs by itself and AI can reach your data. Plus backends and APIs with tests and monitoring.
+- [Modernisation and code audit](https://sentrixcode.com/en/services/modernisation/): Replacing legacy systems step by step while operations carry on, and reviewing existing software in a code audit. At a fixed price, from Monheim am Rhein, Germany.
+- [IT security and penetration testing](https://sentrixcode.com/en/services/security/): A security baseline in every piece of software, penetration tests for critical systems and security tests with swarms of AI agents, also for software we did not build. From Monheim am Rhein, Germany.
+- [AI workshops for mid-sized companies](https://sentrixcode.com/en/services/workshops/): Training for mid-sized and smaller companies, in which your team learns to work better with AI, to bring it into your workflows and to automate work. On site or remote.
+- [Projects](https://sentrixcode.com/en/projects/): Projects by Sentrix Code: an appointment book for dental practices, an AI assistant, apps for iOS and Android, a social commerce platform and our own AI tools.
+- [About us](https://sentrixcode.com/en/about/): Sentrix Code GmbH from Monheim am Rhein, Germany, led by Luca Finn Wiegand and Sven Fredrik Maibaum. Software, apps and AI for mid-sized companies.
+- [Contact](https://sentrixcode.com/en/contact/): Write to Sentrix Code: contact form and email to contact@sentrixcode.com. Sentrix Code GmbH, Monheim am Rhein, Germany.
+- [Imprint](https://sentrixcode.com/en/imprint/): Imprint (legal notice) of Sentrix Code GmbH, Monheim am Rhein, Germany.
+- [Privacy policy](https://sentrixcode.com/en/privacy/): How Sentrix Code GmbH processes personal data on this website.
